@@ -2,6 +2,10 @@
 
 C++17 implementation of exact Euclidean kNN search for batches of new queries against a fixed reference set.
 
+## Full paper
+
+[`full_paper.pdf`](full_paper.pdf) is the full version of our paper, including the appendices.
+
 ## Methods
 
 | Method | Paper label | Search |
